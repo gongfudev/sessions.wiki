@@ -15,6 +15,7 @@ What happened in our [meetup event](https://www.meetup.com/fr-FR/gōngfuIO/event
     https://likelike.glitch.me/
   * http://likelike.org/shows/
   * http://vectorfestival.org/
+  * https://github.com/eviau/uncoupdedes
 
 « LIKELIKE is
 
