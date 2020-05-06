@@ -4,6 +4,7 @@ What happened in our [meetup event](https://www.meetup.com/fr-FR/gōngfuIO/event
 
 * ‹ClojureScript› étude du langage — Andreas et David
 * [‹HappUI›](https://gfio-happui.glitch.me) ([source](https://glitch.com/~gfio-happui)) SVG, LitElement et Open-WebComponents — Olivier
+  * [Ajouté sliders pour modifier la longueur des branches](https://github.com/gongfuio/happui/issues/9)
 
 ## Special guest
 
