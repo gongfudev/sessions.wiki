@@ -7,4 +7,4 @@ What happened in our [meetup event](https://www.meetup.com/fr-FR/gōngfuIO/event
 
 ## Special guest
 
-* [Post Work Hangout](https://post-work-hangout.glitch.me/) — Edith
+* [Post Work Hangout](https://post-work-hangout.glitch.me/) ([source](https://glitch.com/~post-work-hangout)) an MMORPG game — Edith (special guest)
